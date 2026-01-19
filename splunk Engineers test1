@@ -1,0 +1,954 @@
+{
+  "dataset_name": "Fake Splunk Engineer Resumes",
+  "version": "1.0",
+  "created_at": "2026-01-19T00:00:00Z",
+  "notes": "Fictional resumes for testing only. Contact details are fake. Includes intentional duplicates for dedupe testing.",
+  "resumes": [
+    {
+      "resume_id": "splk-0001",
+      "candidate": {
+        "full_name": "Jordan M. Hayes",
+        "email": "jordan.hayes.test+splunk1@fakeemail.com",
+        "phone": "555-201-1101",
+        "location": {
+          "city": "Quantico",
+          "state": "VA",
+          "work_mode": "Hybrid"
+        },
+        "security_clearance": "Active Secret"
+      },
+      "target_role": "Splunk Engineer (SOC/SIEM)",
+      "years_experience_total": 6,
+      "summary": "Splunk Engineer with hands-on experience supporting SOC detection engineering, Splunk ES, ITSI health monitoring, and multi-enclave log onboarding (Windows/Linux/network/cloud). Strong SPL, CIM normalization, and alert tuning for incident response operations.",
+      "skills": {
+        "splunk": [
+          "Splunk Enterprise",
+          "Splunk Enterprise Security (ES)",
+          "Splunk ITSI",
+          "SPL",
+          "CIM normalization",
+          "Data onboarding",
+          "Dashboards & KPIs",
+          "Correlation searches",
+          "Notable event tuning"
+        ],
+        "log_sources": [
+          "Windows Event Logs",
+          "Sysmon",
+          "Linux auditd",
+          "Palo Alto",
+          "Cisco ASA/Firepower",
+          "DNS/DHCP",
+          "EDR telemetry"
+        ],
+        "engineering": [
+          "Indexer + Search Head administration",
+          "Forwarder management",
+          "Deployment Server",
+          "HEC ingestion",
+          "Regex field extractions",
+          "Saved search optimization"
+        ],
+        "security": [
+          "MITRE ATT&CK mapping",
+          "Use case development",
+          "Threat hunting support",
+          "SOAR handoff preparation"
+        ]
+      },
+      "certifications": [
+        "Security+ (IAT II)",
+        "Splunk Core Certified Power User"
+      ],
+      "education": [
+        {
+          "degree": "B.S. Information Technology",
+          "school": "Potomac State University (Fictional)",
+          "year": 2018
+        }
+      ],
+      "experience": [
+        {
+          "title": "Splunk Engineer",
+          "company": "BlueFence Cyber Solutions (Fictional)",
+          "start_date": "2022-03",
+          "end_date": null,
+          "highlights": [
+            "Built and tuned Splunk ES correlation searches to reduce false positives by 30%",
+            "Onboarded 45+ log sources using CIM-aligned field extractions and tagging",
+            "Built SOC dashboards for incident volume, MITRE coverage, and ingestion health",
+            "Supported hybrid ingestion using UF/HF + HEC for cloud and app telemetry"
+          ]
+        },
+        {
+          "title": "SOC Analyst (Splunk-focused)",
+          "company": "MetroSec Services (Fictional)",
+          "start_date": "2020-06",
+          "end_date": "2022-03",
+          "highlights": [
+            "Performed triage and investigations using Splunk ES notable events",
+            "Wrote SPL queries for hunt operations and incident response pivots"
+          ]
+        }
+      ],
+      "keywords": [
+        "Splunk ES",
+        "ITSI",
+        "SPL",
+        "CIM",
+        "Hybrid",
+        "Secret"
+      ]
+    },
+    {
+      "resume_id": "splk-0002",
+      "candidate": {
+        "full_name": "Alyssa R. Bennett",
+        "email": "alyssa.bennett.test+splunk2@fakeemail.com",
+        "phone": "555-201-1102",
+        "location": {
+          "city": "Laurel",
+          "state": "MD",
+          "work_mode": "Onsite"
+        },
+        "security_clearance": "TS/SCI (CI Poly)"
+      },
+      "target_role": "Senior Splunk Engineer / SIEM Architect",
+      "years_experience_total": 12,
+      "summary": "Senior Splunk Engineer with deep experience designing and operating Splunk clusters (SHC + IDX), optimizing ingestion pipelines, and engineering detection content for high-security environments. Skilled in scaling Splunk, SmartStore patterns, and SOC enablement.",
+      "skills": {
+        "splunk": [
+          "Search Head Cluster (SHC)",
+          "Indexer Cluster",
+          "Splunk ES",
+          "Risk-Based Alerting (RBA)",
+          "Data Model acceleration",
+          "KV Store",
+          "SmartStore design patterns"
+        ],
+        "pipelines": [
+          "Cribl",
+          "Kafka (log transport)",
+          "Syslog-ng",
+          "HEC gateway",
+          "Parsing optimization"
+        ],
+        "security_engineering": [
+          "Detection engineering",
+          "MITRE ATT&CK coverage mapping",
+          "Threat hunting workflows",
+          "SOC playbook integration"
+        ],
+        "platforms": [
+          "Windows",
+          "Linux",
+          "VMware",
+          "AWS (CloudTrail/GuardDuty logs)",
+          "Azure (Activity logs)"
+        ]
+      },
+      "certifications": [
+        "Splunk Enterprise Certified Admin",
+        "Splunk Enterprise Security Certified Admin",
+        "CISSP"
+      ],
+      "education": [
+        {
+          "degree": "M.S. Cybersecurity",
+          "school": "Capital Tech Institute (Fictional)",
+          "year": 2015
+        }
+      ],
+      "experience": [
+        {
+          "title": "SIEM Architect (Splunk)",
+          "company": "RedCrest Federal Programs (Fictional)",
+          "start_date": "2020-01",
+          "end_date": null,
+          "highlights": [
+            "Architected SHC + IDX cluster scaling to support 2TB/day ingestion",
+            "Implemented RBA framework to prioritize high-confidence alerts",
+            "Led data onboarding governance (CIM, naming standards, index strategy)",
+            "Created executive SOC dashboards for risk posture and trending"
+          ]
+        },
+        {
+          "title": "Splunk Engineer",
+          "company": "IronHarbor Security (Fictional)",
+          "start_date": "2014-04",
+          "end_date": "2019-12",
+          "highlights": [
+            "Developed 120+ detection use cases mapped to ATT&CK techniques",
+            "Improved search performance by tuning accelerated data models"
+          ]
+        }
+      ],
+      "keywords": [
+        "TS/SCI",
+        "CI Poly",
+        "Splunk Architect",
+        "SHC",
+        "Indexer Cluster",
+        "RBA"
+      ]
+    },
+    {
+      "resume_id": "splk-0003",
+      "candidate": {
+        "full_name": "Miguel T. Alvarez",
+        "email": "miguel.alvarez.test+splunk3@fakeemail.com",
+        "phone": "555-201-1103",
+        "location": {
+          "city": "San Antonio",
+          "state": "TX",
+          "work_mode": "Remote"
+        },
+        "security_clearance": "Public Trust"
+      },
+      "target_role": "Splunk Cloud Engineer",
+      "years_experience_total": 5,
+      "summary": "Splunk Cloud-focused engineer supporting ingestion modernization, app integrations, and dashboarding for operational visibility. Strong SPL fundamentals and experience bridging data sources across AWS/Azure, endpoint tooling, and IT operations signals.",
+      "skills": {
+        "splunk": [
+          "Splunk Cloud",
+          "SPL",
+          "Saved searches",
+          "Dashboards",
+          "Data onboarding",
+          "Apps/Add-ons configuration"
+        ],
+        "cloud": [
+          "AWS CloudTrail",
+          "AWS Config",
+          "Azure Activity Logs",
+          "Azure AD Sign-ins",
+          "S3 ingestion patterns"
+        ],
+        "integrations": [
+          "CrowdStrike log ingestion",
+          "Okta logs",
+          "ServiceNow ticket enrichment"
+        ],
+        "it_ops": [
+          "ITSI basics",
+          "MTTR dashboards",
+          "Alert routing",
+          "Data quality monitoring"
+        ]
+      },
+      "certifications": [
+        "Splunk Core Certified User",
+        "AWS Certified Cloud Practitioner"
+      ],
+      "education": [
+        {
+          "degree": "A.S. Network Administration",
+          "school": "Lone Star Community College (Fictional)",
+          "year": 2019
+        }
+      ],
+      "experience": [
+        {
+          "title": "Splunk Cloud Engineer",
+          "company": "SkyTrail Analytics (Fictional)",
+          "start_date": "2022-02",
+          "end_date": null,
+          "highlights": [
+            "Integrated cloud security logs into Splunk Cloud (AWS + Azure)",
+            "Built executive dashboards for top alerts, trends, and log coverage",
+            "Created SPL macros and lookups to standardize enrichment"
+          ]
+        },
+        {
+          "title": "Systems Analyst (Monitoring)",
+          "company": "BrightRiver IT (Fictional)",
+          "start_date": "2020-01",
+          "end_date": "2022-02",
+          "highlights": [
+            "Supported monitoring and reporting workflows for hybrid infrastructure",
+            "Produced operational metrics dashboards for leadership reviews"
+          ]
+        }
+      ],
+      "keywords": [
+        "Splunk Cloud",
+        "Remote",
+        "Public Trust",
+        "AWS",
+        "Azure"
+      ]
+    },
+    {
+      "resume_id": "splk-0004",
+      "candidate": {
+        "full_name": "Stephanie K. Nguyen",
+        "email": "stephanie.nguyen.test+splunk4@fakeemail.com",
+        "phone": "555-201-1104",
+        "location": {
+          "city": "Tampa",
+          "state": "FL",
+          "work_mode": "Onsite"
+        },
+        "security_clearance": "Active Secret"
+      },
+      "target_role": "Detection Engineer (Splunk ES)",
+      "years_experience_total": 8,
+      "summary": "Detection engineer specializing in Splunk ES content, cyber threat hunting support, and SOC investigation optimization. Strong experience authoring correlation searches, risk scoring, and building actionable dashboards aligned to ATT&CK tactics.",
+      "skills": {
+        "splunk": [
+          "Splunk ES",
+          "Correlation searches",
+          "Threat intelligence enrichment",
+          "Notable event tuning",
+          "Risk scoring",
+          "Data model optimization"
+        ],
+        "security": [
+          "MITRE ATT&CK",
+          "Threat hunting",
+          "Incident response support",
+          "IOC integration"
+        ],
+        "tools": [
+          "CrowdStrike",
+          "Trellix/McAfee EDR logs",
+          "Palo Alto",
+          "Proofpoint email telemetry"
+        ]
+      },
+      "certifications": [
+        "CySA+",
+        "Splunk Core Certified Power User"
+      ],
+      "education": [
+        {
+          "degree": "B.S. Cybersecurity",
+          "school": "Gulf Coast University (Fictional)",
+          "year": 2016
+        }
+      ],
+      "experience": [
+        {
+          "title": "Detection Engineer (Splunk ES)",
+          "company": "HarborPoint Cyber (Fictional)",
+          "start_date": "2021-07",
+          "end_date": null,
+          "highlights": [
+            "Authored 60+ correlation searches for endpoint, network, and cloud detections",
+            "Reduced SOC alert noise by implementing suppression logic and tuning thresholds",
+            "Built ATT&CK heatmap dashboards for coverage reporting"
+          ]
+        },
+        {
+          "title": "SOC Analyst II",
+          "company": "CobaltWatch Services (Fictional)",
+          "start_date": "2018-06",
+          "end_date": "2021-07",
+          "highlights": [
+            "Performed incident triage and root cause analysis using Splunk ES",
+            "Created SPL hunts for lateral movement and privilege escalation patterns"
+          ]
+        }
+      ],
+      "keywords": [
+        "Detection Engineering",
+        "Splunk ES",
+        "Secret",
+        "SOC",
+        "ATT&CK"
+      ]
+    },
+    {
+      "resume_id": "splk-0005",
+      "candidate": {
+        "full_name": "Darius P. Coleman",
+        "email": "darius.coleman.test+splunk5@fakeemail.com",
+        "phone": "555-201-1105",
+        "location": {
+          "city": "Huntsville",
+          "state": "AL",
+          "work_mode": "Hybrid"
+        },
+        "security_clearance": "Eligible for Secret (recent background check)"
+      },
+      "target_role": "Junior Splunk Engineer",
+      "years_experience_total": 2,
+      "summary": "Junior Splunk Engineer supporting basic administration, forwarder deployments, SPL reporting, and log onboarding. Comfortable with Linux troubleshooting and building operational dashboards for SOC and IT ops teams.",
+      "skills": {
+        "splunk": [
+          "SPL fundamentals",
+          "Saved searches",
+          "Forwarder deployment",
+          "Basic parsing",
+          "Dashboards"
+        ],
+        "systems": [
+          "Linux",
+          "Windows",
+          "Active Directory basics"
+        ],
+        "support": [
+          "Ticketing (ITSM)",
+          "Monitoring support",
+          "Runbooks"
+        ]
+      },
+      "certifications": [
+        "Splunk Core Certified User",
+        "Security+ (IAT II)"
+      ],
+      "education": [
+        {
+          "degree": "B.S. Information Systems",
+          "school": "North Alabama Tech (Fictional)",
+          "year": 2023
+        }
+      ],
+      "experience": [
+        {
+          "title": "Cyber Support Engineer (Splunk)",
+          "company": "RocketGate Systems (Fictional)",
+          "start_date": "2024-05",
+          "end_date": null,
+          "highlights": [
+            "Deployed Splunk Universal Forwarders to 150+ endpoints using standardized configs",
+            "Created SPL reports for authentication failures and anomalous process activity",
+            "Assisted with data onboarding documentation and validation checklists"
+          ]
+        }
+      ],
+      "keywords": [
+        "Junior",
+        "Splunk",
+        "Hybrid",
+        "Security+",
+        "Forwarders"
+      ]
+    },
+    {
+      "resume_id": "splk-0006",
+      "candidate": {
+        "full_name": "Priya S. Raman",
+        "email": "priya.raman.test+splunk6@fakeemail.com",
+        "phone": "555-201-1106",
+        "location": {
+          "city": "Colorado Springs",
+          "state": "CO",
+          "work_mode": "Onsite"
+        },
+        "security_clearance": "TS/SCI"
+      },
+      "target_role": "Splunk Platform Engineer (Cluster Ops)",
+      "years_experience_total": 10,
+      "summary": "Splunk Platform Engineer specializing in high-availability deployments, performance tuning, and secure operations in restricted environments. Experienced with SHC/IDX cluster maintenance, app vetting, and ingestion pipeline resiliency.",
+      "skills": {
+        "splunk": [
+          "Search Head Cluster",
+          "Indexer Cluster",
+          "Deployment Server",
+          "Cluster maintenance (rolling restarts)",
+          "Performance tuning",
+          "License monitoring",
+          "App vetting and upgrade planning"
+        ],
+        "security": [
+          "STIG-aligned hardening practices",
+          "Role-based access control",
+          "Audit logging",
+          "Data retention policies"
+        ],
+        "ops": [
+          "Capacity planning",
+          "Upgrade execution",
+          "Health monitoring KPIs",
+          "Backup/restore validation"
+        ]
+      },
+      "certifications": [
+        "Splunk Enterprise Certified Admin",
+        "Linux+",
+        "CISSP"
+      ],
+      "education": [
+        {
+          "degree": "B.S. Computer Science",
+          "school": "Front Range University (Fictional)",
+          "year": 2012
+        }
+      ],
+      "experience": [
+        {
+          "title": "Splunk Platform Engineer",
+          "company": "MountainShield Defense IT (Fictional)",
+          "start_date": "2019-09",
+          "end_date": null,
+          "highlights": [
+            "Supported SHC + IDX clusters with uptime >99.9%",
+            "Improved indexing throughput by optimizing parsing queues and batching",
+            "Led Splunk upgrades across multiple environments with minimal downtime"
+          ]
+        },
+        {
+          "title": "Systems Engineer",
+          "company": "Aurora SecureOps (Fictional)",
+          "start_date": "2016-01",
+          "end_date": "2019-09",
+          "highlights": [
+            "Managed Linux infrastructure supporting SIEM and monitoring platforms",
+            "Hardened servers using baseline compliance checklists and audit validation"
+          ]
+        }
+      ],
+      "keywords": [
+        "TS/SCI",
+        "Splunk Platform",
+        "Cluster",
+        "Onsite",
+        "HA"
+      ]
+    },
+    {
+      "resume_id": "splk-0007",
+      "candidate": {
+        "full_name": "Ethan J. Pierce",
+        "email": "ethan.pierce.test+splunk7@fakeemail.com",
+        "phone": "555-201-1107",
+        "location": {
+          "city": "Washington",
+          "state": "DC",
+          "work_mode": "Hybrid"
+        },
+        "security_clearance": "Top Secret"
+      },
+      "target_role": "Splunk SOAR Engineer",
+      "years_experience_total": 7,
+      "summary": "Splunk SOAR engineer integrating Splunk ES notable events into automated playbooks. Experienced creating enrichment, containment, and triage workflows; connects SOAR to ticketing, EDR, and threat intel feeds to reduce manual SOC workload.",
+      "skills": {
+        "splunk": [
+          "Splunk ES integrations",
+          "Splunk SOAR (playbooks)",
+          "Event enrichment",
+          "Automation workflows",
+          "API integrations"
+        ],
+        "integrations": [
+          "ServiceNow",
+          "CrowdStrike",
+          "Palo Alto",
+          "VirusTotal",
+          "Okta"
+        ],
+        "automation": [
+          "Python scripting",
+          "Webhook triggers",
+          "Workflow error handling",
+          "Audit trails and metrics"
+        ]
+      },
+      "certifications": [
+        "Splunk Core Certified Power User",
+        "GCIH"
+      ],
+      "education": [
+        {
+          "degree": "B.S. Information Assurance",
+          "school": "National Cyber College (Fictional)",
+          "year": 2017
+        }
+      ],
+      "experience": [
+        {
+          "title": "SOAR Engineer (Splunk)",
+          "company": "CapitolEdge Cyber (Fictional)",
+          "start_date": "2022-06",
+          "end_date": null,
+          "highlights": [
+            "Built 25+ SOAR playbooks for phishing, malware triage, and credential threats",
+            "Reduced manual triage effort by 40% through automation workflows",
+            "Implemented alert-to-ticket pipelines and metrics reporting"
+          ]
+        },
+        {
+          "title": "SOC Analyst",
+          "company": "ShieldWorks Ops (Fictional)",
+          "start_date": "2019-03",
+          "end_date": "2022-06",
+          "highlights": [
+            "Performed incident triage using Splunk ES and endpoint tooling",
+            "Created enrichment lookups to accelerate investigations"
+          ]
+        }
+      ],
+      "keywords": [
+        "SOAR",
+        "Top Secret",
+        "Hybrid",
+        "Playbooks",
+        "Automation"
+      ]
+    },
+    {
+      "resume_id": "splk-0008",
+      "candidate": {
+        "full_name": "Nina V. Stokes",
+        "email": "nina.stokes.test+splunk8@fakeemail.com",
+        "phone": "555-201-1108",
+        "location": {
+          "city": "Honolulu",
+          "state": "HI",
+          "work_mode": "Remote"
+        },
+        "security_clearance": "None"
+      },
+      "target_role": "Splunk Dashboard Developer (SOC/IT Ops)",
+      "years_experience_total": 4,
+      "summary": "Splunk dashboard developer building operational visibility for SOC and IT teams using SPL-driven visualizations, KPIs, and drilldowns. Strong in stakeholder requirements, reporting, and consistent naming conventions for field extractions.",
+      "skills": {
+        "splunk": [
+          "Dashboards",
+          "Reports",
+          "SPL",
+          "Token-based drilldowns",
+          "Lookups",
+          "Field extractions"
+        ],
+        "reporting": [
+          "Executive reporting",
+          "Operational KPIs",
+          "Usage analytics"
+        ],
+        "it_ops": [
+          "Service health monitoring",
+          "Incident metrics",
+          "Capacity trending"
+        ]
+      },
+      "certifications": [
+        "Splunk Core Certified User"
+      ],
+      "education": [
+        {
+          "degree": "B.A. Management Information Systems",
+          "school": "Pacific State University (Fictional)",
+          "year": 2021
+        }
+      ],
+      "experience": [
+        {
+          "title": "Splunk Reporting Analyst",
+          "company": "WavePoint Technology (Fictional)",
+          "start_date": "2022-01",
+          "end_date": null,
+          "highlights": [
+            "Built dashboards used by leadership for weekly cyber posture briefings",
+            "Standardized field naming and tags to support clean reporting outputs",
+            "Created drilldown workflows for SOC analysts to pivot investigations"
+          ]
+        }
+      ],
+      "keywords": [
+        "Dashboards",
+        "Remote",
+        "No Clearance",
+        "Reporting",
+        "SPL"
+      ]
+    },
+    {
+      "resume_id": "splk-0009",
+      "candidate": {
+        "full_name": "Caleb W. Morgan",
+        "email": "caleb.morgan.test+splunk9@fakeemail.com",
+        "phone": "555-201-1109",
+        "location": {
+          "city": "Arlington",
+          "state": "VA",
+          "work_mode": "Hybrid"
+        },
+        "security_clearance": "TS/SCI (Full Scope Poly)"
+      },
+      "target_role": "Principal Splunk Engineer (Enterprise SIEM)",
+      "years_experience_total": 15,
+      "summary": "Principal Splunk Engineer leading enterprise SIEM engineering across multiple enclaves, with specialization in secure ingestion architectures, performance hardening, and executive compliance reporting. Experienced integrating endpoint/network/cloud telemetry at scale.",
+      "skills": {
+        "splunk": [
+          "Enterprise Splunk Engineering",
+          "SHC/IDX design",
+          "Splunk ES content governance",
+          "Data Model acceleration",
+          "Performance tuning",
+          "Capacity planning",
+          "RBAC"
+        ],
+        "integration": [
+          "Cross-domain log aggregation patterns",
+          "HEC ingestion gateways",
+          "Cribl pipelines",
+          "Kafka transport"
+        ],
+        "security": [
+          "Zero Trust visibility support",
+          "Compliance reporting",
+          "Audit-ready dashboards",
+          "Insider threat telemetry use cases"
+        ]
+      },
+      "certifications": [
+        "Splunk Enterprise Certified Admin",
+        "Splunk ES Certified Admin",
+        "GCIA",
+        "CISSP"
+      ],
+      "education": [
+        {
+          "degree": "M.S. Information Systems",
+          "school": "Atlantic Graduate School (Fictional)",
+          "year": 2010
+        }
+      ],
+      "experience": [
+        {
+          "title": "Principal Splunk Engineer",
+          "company": "SilverGate National Security (Fictional)",
+          "start_date": "2018-08",
+          "end_date": null,
+          "highlights": [
+            "Designed secure ingestion architecture supporting 3TB/day across multiple environments",
+            "Led Splunk ES governance including app certification, naming, and use case lifecycle",
+            "Implemented dashboards supporting executive risk posture and compliance tracking"
+          ]
+        },
+        {
+          "title": "Senior SIEM Engineer",
+          "company": "Helios Cyber Systems (Fictional)",
+          "start_date": "2013-02",
+          "end_date": "2018-08",
+          "highlights": [
+            "Managed Splunk infrastructure upgrades and performance optimizations",
+            "Mentored junior engineers and established operational runbooks"
+          ]
+        }
+      ],
+      "keywords": [
+        "TS/SCI",
+        "Full Scope Poly",
+        "Principal",
+        "Enterprise SIEM",
+        "Large Scale"
+      ]
+    },
+    {
+      "resume_id": "splk-0010",
+      "candidate": {
+        "full_name": "Samantha L. Ortiz",
+        "email": "samantha.ortiz.test+splunk10@fakeemail.com",
+        "phone": "555-201-1110",
+        "location": {
+          "city": "Reston",
+          "state": "VA",
+          "work_mode": "Onsite"
+        },
+        "security_clearance": "Active Secret"
+      },
+      "target_role": "Splunk Engineer (Multi-Enclave / Gov)",
+      "years_experience_total": 9,
+      "summary": "Splunk Engineer supporting secure environments with strong focus on log onboarding validation, compliance-friendly dashboards, and reliable Splunk operations. Experienced supporting RMF evidence reporting and operational metrics for leadership.",
+      "skills": {
+        "splunk": [
+          "Splunk Enterprise",
+          "Splunk ES",
+          "SPL",
+          "CIM onboarding",
+          "Index strategy",
+          "Parsing and props/transforms",
+          "Deployment Server"
+        ],
+        "governance": [
+          "RMF evidence reporting",
+          "Audit-friendly dashboards",
+          "Documentation and SOPs",
+          "Change control support"
+        ],
+        "systems": [
+          "Linux administration",
+          "Windows log onboarding",
+          "Network device syslog"
+        ]
+      },
+      "certifications": [
+        "Security+ (IAT II)",
+        "Splunk Core Certified Power User"
+      ],
+      "education": [
+        {
+          "degree": "B.S. Computer Information Systems",
+          "school": "Northern Virginia University (Fictional)",
+          "year": 2014
+        }
+      ],
+      "experience": [
+        {
+          "title": "Splunk Engineer",
+          "company": "GraniteBridge Federal Services (Fictional)",
+          "start_date": "2020-05",
+          "end_date": null,
+          "highlights": [
+            "Delivered Splunk dashboards supporting compliance reporting and operational oversight",
+            "Established onboarding checklists and validation routines for new data sources",
+            "Supported configuration management and controlled Splunk change deployments"
+          ]
+        },
+        {
+          "title": "Systems Administrator",
+          "company": "RapidStone IT (Fictional)",
+          "start_date": "2017-01",
+          "end_date": "2020-05",
+          "highlights": [
+            "Managed Linux/Windows systems supporting monitoring platforms",
+            "Assisted with patching and environment sustainment activities"
+          ]
+        }
+      ],
+      "keywords": [
+        "Secret",
+        "Onsite",
+        "RMF",
+        "SOP",
+        "Splunk ES"
+      ]
+    },
+
+    {
+      "resume_id": "splk-0011",
+      "duplicate_test": {
+        "type": "near_duplicate",
+        "duplicate_of_resume_id": "splk-0001",
+        "notes": "Near-duplicate of splk-0001 with small changes (typos, altered spacing, small wording changes)."
+      },
+      "candidate": {
+        "full_name": "Jordan Hayes",
+        "email": "jordan.hayes.test+splunk1dup@fakeemail.com",
+        "phone": "555-201-1101",
+        "location": {
+          "city": "Quantico",
+          "state": "VA",
+          "work_mode": "Hybrid"
+        },
+        "security_clearance": "Active Secret"
+      },
+      "target_role": "Splunk Engineer",
+      "years_experience_total": 6,
+      "summary": "Splunk Engineer with experience supporting SOC detection engineering, Splunk ES, and ITSI service health dashboards. Strong SPL, CIM normalization, alert tuning, and onboarding logs from Windows/Linux/network/cloud sources.",
+      "skills": {
+        "splunk": [
+          "Splunk ES",
+          "ITSI",
+          "SPL",
+          "CIM",
+          "Correlation searches",
+          "Dashboards"
+        ],
+        "engineering": [
+          "Forwarders",
+          "HEC ingestion",
+          "Deployment Server"
+        ]
+      },
+      "certifications": [
+        "Security+ (IAT II)",
+        "Splunk Core Certified Power User"
+      ],
+      "experience": [
+        {
+          "title": "Splunk Engineer",
+          "company": "BlueFence Cyber Solutions (Fictional)",
+          "start_date": "2022-03",
+          "end_date": null,
+          "highlights": [
+            "Tuned ES correlation searches and reduced false positives",
+            "Onboarded multiple data sources using CIM-aligned extraction rules",
+            "Built SOC dashboards for ingestion health and detection reporting"
+          ]
+        }
+      ],
+      "keywords": [
+        "Splunk",
+        "ES",
+        "ITSI",
+        "Secret"
+      ]
+    },
+    {
+      "resume_id": "splk-0012",
+      "duplicate_test": {
+        "type": "exact_duplicate",
+        "duplicate_of_resume_id": "splk-0005",
+        "notes": "Exact duplicate content for strict hash-based dedupe testing."
+      },
+      "candidate": {
+        "full_name": "Darius P. Coleman",
+        "email": "darius.coleman.test+splunk5@fakeemail.com",
+        "phone": "555-201-1105",
+        "location": {
+          "city": "Huntsville",
+          "state": "AL",
+          "work_mode": "Hybrid"
+        },
+        "security_clearance": "Eligible for Secret (recent background check)"
+      },
+      "target_role": "Junior Splunk Engineer",
+      "years_experience_total": 2,
+      "summary": "Junior Splunk Engineer supporting basic administration, forwarder deployments, SPL reporting, and log onboarding. Comfortable with Linux troubleshooting and building operational dashboards for SOC and IT ops teams.",
+      "skills": {
+        "splunk": [
+          "SPL fundamentals",
+          "Saved searches",
+          "Forwarder deployment",
+          "Basic parsing",
+          "Dashboards"
+        ],
+        "systems": [
+          "Linux",
+          "Windows",
+          "Active Directory basics"
+        ],
+        "support": [
+          "Ticketing (ITSM)",
+          "Monitoring support",
+          "Runbooks"
+        ]
+      },
+      "certifications": [
+        "Splunk Core Certified User",
+        "Security+ (IAT II)"
+      ],
+      "education": [
+        {
+          "degree": "B.S. Information Systems",
+          "school": "North Alabama Tech (Fictional)",
+          "year": 2023
+        }
+      ],
+      "experience": [
+        {
+          "title": "Cyber Support Engineer (Splunk)",
+          "company": "RocketGate Systems (Fictional)",
+          "start_date": "2024-05",
+          "end_date": null,
+          "highlights": [
+            "Deployed Splunk Universal Forwarders to 150+ endpoints using standardized configs",
+            "Created SPL reports for authentication failures and anomalous process activity",
+            "Assisted with data onboarding documentation and validation checklists"
+          ]
+        }
+      ],
+      "keywords": [
+        "Junior",
+        "Splunk",
+        "Hybrid",
+        "Security+",
+        "Forwarders"
+      ]
+    }
+  ]
+}
